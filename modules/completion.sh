@@ -3,7 +3,7 @@
 
 # ==========================================
 # FEATURE 2: COMPLETION SCREEN
-# By Andrew
+# By Matthew
 # ==========================================
 
 completion_screen() {

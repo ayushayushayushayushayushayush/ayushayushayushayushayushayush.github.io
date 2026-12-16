@@ -2,7 +2,7 @@
 #!/bin/bash
 
 # ==========================================
-# FEATURE 2: OUTPUT DIRECTORY
+# FEATURE 1: OUTPUT DIRECTORY
 # By Matthew
 # ==========================================
 
