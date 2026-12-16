@@ -1,14 +1,16 @@
 # File Extension Organizer
 
-A short description of what this project does and who it's for
+Bash shell application that automatically creates subdirectories and move files from an input directory into the subdirectories.
 
 ## Installation
 
-Steps to install and run the project
+1) `git clone https://github.com/ayushayushayushayushayushayush/ayushayushayushayushayushayush.github.io.git`
+2) `cd ./ayushayushayushayushayushayush/ayushayushayushayushayushayush.github.io`
+3) `chmod u+x main.sh`
 
 ## Usage
 
-Examples of how to use the project.
+`./main.sh` to launch the application.
 
 ### Authors 
 
