@@ -5,7 +5,7 @@ Bash shell application that automatically creates subdirectories and move files 
 ## Installation
 
 1) `git clone https://github.com/ayushayushayushayushayushayush/ayushayushayushayushayushayush.github.io.git`
-2) `cd ./ayushayushayushayushayushayush/ayushayushayushayushayushayush.github.io`
+2) `cd ./ayushayushayushayushayushayush.github.io`
 3) `chmod u+x main.sh`
 
 ## Usage
