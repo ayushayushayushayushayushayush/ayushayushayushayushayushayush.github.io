@@ -1,3 +1,6 @@
+
+** this README file should be updated to show more details on how the program works and what it does
+
 # File Extension Organizer
 
 Bash shell application that automatically creates subdirectories and move files from an input directory into the subdirectories.
